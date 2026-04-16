@@ -1,0 +1,1 @@
+<h1>Hello dari laravel view</h1>
